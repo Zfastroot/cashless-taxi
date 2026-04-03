@@ -17,4 +17,4 @@ class User(AbstractUser):
     REQUIRED_FIELDS = ["email", "phone_number", "full_name", "role"]
 
     def __str__(self):
-        return f"{self.full_name} ({self.role})"
+        return f"{self.username} ({self.role})"
